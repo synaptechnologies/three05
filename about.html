@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - THREE 05 RESTAURANT & BAR</title>
+  <meta name="description" content="Learn about THREE 05 RESTAURANT & BAR, our history, mission, and commitment to serving authentic Ghanaian cuisine.">
+  <meta name="keywords" content="about THREE 05, restaurant history, Ghanaian cuisine, East legon restaurant">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="https://placehold.co/32x32/f3c13e/1a1a1a?text=05">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container header-content">
+      <a href="index.html" class="logo">THREE 05</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html" class="active">About Us</a></li>
+        </ul>
+      </nav>
+      <div class="header-right">
+        <button class="cart-toggle-desktop">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span>
+        </button>
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="about-section">
+    <div class="container">
+      <h1 class="section-title">Our Story</h1>
+      <div class="about-content">
+        <div class="about-text">
+          <h2>Welcome to THREE 05</h2>
+          <p>THREE 05 RESTAURANT & BAR is where we bring you the authentic taste of Ghanaian cuisine combined with a modern dining experience. Located in the heart of East Legon, our restaurant has become a favorite destination for food lovers seeking genuine flavors and exceptional service.</p>
+          <p>Founded with a passion for culinary excellence, we celebrate the rich culinary heritage of Ghana while embracing contemporary dining trends. Our menu features a wide variety of local dishes prepared with the finest ingredients and traditional cooking methods passed down through generations.</p>
+          <p>At THREE 05, we believe that dining is not just about food, but about creating memorable experiences. Our warm and inviting atmosphere, combined with our attentive service, ensures that every visit is special.</p>
+        </div>
+        <div class="about-image">
+          <img src="https://placehold.co/600x400/1a1a1a/f3c13e?text=Our+Ambiance" alt="Interior of THREE 05 RESTAURANT & BAR">
+        </div>
+      </div>
+      
+      <div class="restaurant-info">
+        <h3>Restaurant Information</h3>
+        <div class="info-grid">
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong>Location</strong>
+                <span>East legon ARS roundabout</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <strong>Phone</strong>
+                <span>+233 24 404 0405</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <strong>Hours</strong>
+                <span>Mon-Sat: 11am - 10pm<br>Sun: 10am - 10pm</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-utensils"></i>
+              <div>
+                <strong>Cuisine</strong>
+                <span>Ghanaian & Continental</span>
+              </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay"></div>
+  <div class="cart">
+    <div class="cart-header">
+      <h3>Your Order</h3>
+      <button class="cart-close">&times;</button>
+    </div>
+    <div class="cart-items">
+      <!-- Cart items will be loaded here via JavaScript -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span class="total">GHC 0.00</span>
+      </div>
+      <button class="cart-checkout">Order via WhatsApp</button>
+    </div>
+  </div>
+
+  <!-- Floating Cart Toggle Button -->
+  <button class="cart-toggle-mobile">
+    <i class="fas fa-shopping-cart"></i>
+    <span class="cart-count">0</span>
+  </button>
+
+  <!-- Custom Alert Modal -->
+  <div id="custom-alert" class="alert-modal">
+    <div class="alert-content">
+      <p id="alert-message"></p>
+      <button id="alert-close">OK</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>THREE 05</h3>
+          <p>Your home for authentic Ghanaian cuisine and continental dishes in a vibrant, welcoming atmosphere.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Us</h3>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> East legon ARS roundabout</li>
+            <li><i class="fas fa-phone"></i> +233 24 404 0405</li>
+            <li><i class="fas fa-clock"></i> Mon-Sat: 11am-10pm, Sun: 10am-10pm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="social-links">
+          <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="#" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+        <div class="copyright">
+          <p>&copy; 2024 THREE 05 RESTAURANT & BAR. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

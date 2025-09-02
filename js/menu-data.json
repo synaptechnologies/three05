@@ -1,0 +1,121 @@
+{
+  "restaurant": {
+    "name": "THREE 05 RESTAURANT & BAR",
+    "phone": "+233244040405",
+    "location": "East legon ARS roundabout",
+    "hours": {
+      "monday-saturday": "11am - 10pm",
+      "sunday": "10am - 10pm"
+    }
+  },
+  "menu": {
+    "chef_specials": [
+       {
+        "id": "ad1",
+        "name": "Assorted Jollof",
+        "price": 130,
+        "description": "Jollof rice with assorted meats"
+      },
+      {
+        "id": "rd3",
+        "name": "Grilled Tilapia with Banku",
+        "price": 100,
+        "description": "Whole grilled tilapia served with two balls of banku"
+      },
+      {
+        "id": "rd14",
+        "name": "Grilled Tilapia with Plantain",
+        "price": 130,
+        "description": "Grilled tilapia served with fried plantain"
+      },
+      {
+        "id": "ad2",
+        "name": "Assorted Fried Rice",
+        "price": 130,
+        "description": "Fried rice with assorted meats"
+      }
+    ],
+    "local_dishes": [
+      {
+        "id": "ld1",
+        "name": "Fufu",
+        "price": 15,
+        "description": "With your choice of soup. Price is for fufu only.",
+        "priceOptions": [15, 20, 25, 30]
+      },
+      {
+        "id": "ld2",
+        "name": "Banku",
+        "price": 10,
+        "description": "With your choice of soup or stew. Price is for banku only.",
+        "extraPrice": 5
+      },
+      {
+        "id": "ld3",
+        "name": "Rice Ball (Omo Tuo)",
+        "price": 10,
+        "description": "Served with choice of soup. Price is for rice balls only.",
+        "extraPrice": 5
+      },
+      {
+        "id": "ld4",
+        "name": "Tuo Zaafi",
+        "price": 15,
+        "description": "Northern Ghanaian specialty. Price is for TZ only.",
+        "priceOptions": [15, 20]
+      }
+    ],
+    "soups": [
+      {"id": "s1", "name": "Goat Soup", "price": 0, "description": "Rich soup with goat meat"},
+      {"id": "s2", "name": "Chicken Soup", "price": 0, "description": "Flavorful chicken soup"},
+      {"id": "s3", "name": "Tilapia Light Soup", "price": 0, "description": "Light soup with tilapia fish"},
+      {"id": "s4", "name": "Prawn Light Soup", "price": 0, "description": "Light soup with prawns"},
+      {"id": "s5", "name": "Okro Stew", "price": 5, "description": "Okra stew", "priceOptions": [5, 10, 15]},
+      {"id": "s6", "name": "Bush Meat Soup", "price": 0, "description": "Traditional soup with bush meat"},
+      {"id": "s7", "name": "Groundnut Soup", "price": 0, "description": "Peanut-based soup"},
+      {"id": "s8", "name": "Palm Nut Soup", "price": 0, "description": "Soup made from palm nuts"}
+    ],
+    "regular_dishes": [
+      {"id": "rd1", "name": "Jollof & Grilled Chicken", "price": 100, "description": "Jollof rice served with grilled chicken"},
+      {"id": "rd2", "name": "Jollof & Spicy Goat", "price": 100, "description": "Jollof fried rice with spicy goat meat"},
+      {"id": "rd4", "name": "Yam Chips with Chicken", "price": 95, "description": "Crispy yam chips served with chicken"},
+      {"id": "rd5", "name": "Yam Chips with Goat", "price": 95, "description": "Crispy yam chips served with goat meat"},
+      {"id": "rd17", "name": "Waakye with Shito", "price": 80, "description": "Rice and beans with shito sauce"},
+      {"id": "rd7", "name": "Yam & Plantain with Egg Stew", "price": 100, "description": "Boiled yam and plantain with egg stew"},
+      {"id": "rd9", "name": "Plantain & Yam with Kontomire", "price": 100, "description": "Plantain and yam with kontomire stew (abom)"},
+      {"id": "rd12", "name": "Spicy Wings with Jollof", "price": 110, "description": "Spicy chicken wings served with jollof rice"},
+      {"id": "rd13", "name": "Spicy Wings with Fried Rice", "price": 110, "description": "Spicy chicken wings served with fried rice"},
+      {"id": "rd20", "name": "Indomie Special", "price": 70, "description": "Indomie noodles with vegetables and egg"},
+      {"id": "ad3", "name": "Assorted Noodles", "price": 120, "description": "Noodles with assorted meats"}
+    ],
+    "meat_protein": [
+      {"id": "mp1", "name": "Goat", "price": 35, "description": "Fresh goat meat", "priceOptions": [35, 40]},
+      {"id": "mp2", "name": "Cow Beef", "price": 30, "description": "Quality beef cuts", "priceOptions": [30, 35]},
+      {"id": "mp4", "name": "Local Chicken", "price": 25, "description": "Fresh local chicken", "priceOptions": [25, 30]},
+      {"id": "mp5", "name": "Tilapia Half", "price": 50, "description": "Half tilapia fish", "priceOptions": [50, 60, 70]},
+      {"id": "mp11", "name": "Bush Meat", "price": 60, "description": "Wild game meat", "priceOptions": [60, 70]},
+      {"id": "mp13", "name": "Snail", "price": 30, "description": "Fresh snails", "priceOptions": [30, 40, 50]},
+      {"id": "mp14", "name": "Egg", "price": 5, "description": "Fresh egg"}
+    ],
+    "extras": [
+      {"id": "e1", "name": "Jollof Rice", "price": 45, "description": "Side of our signature jollof"},
+      {"id": "e2", "name": "Fried Rice", "price": 45, "description": "Side of special fried rice"},
+      {"id": "e3", "name": "Plain Rice", "price": 30, "description": "Steamed plain rice"},
+      {"id": "e4", "name": "Yam Chips", "price": 10, "description": "Crispy fried yam chips"},
+      {"id": "e6", "name": "Grilled Chicken", "price": 30, "description": "A piece of grilled chicken"},
+      {"id": "e11", "name": "Avocado", "price": 10, "description": "Fresh avocado slice"},
+      {"id": "e12", "name": "Boiled Egg", "price": 5, "description": "Boiled egg"},
+      {"id": "e15", "name": "Sausage", "price": 5, "description": "Beef sausage"}
+    ],
+    "beverages": [
+        {"id": "b1", "name": "Bissap (Sobolo)", "price": 15, "description": "Refreshing hibiscus iced tea"},
+        {"id": "b2", "name": "Asaana", "price": 15, "description": "Sweet, caramelized corn drink"},
+        {"id": "b3", "name": "Palm Wine", "price": 20, "description": "Freshly tapped palm wine"},
+        {"id": "b4", "name": "Star Beer", "price": 20, "description": "Local Ghanaian lager"},
+        {"id": "b5", "name": "Club Beer", "price": 20, "description": "Ghana's premier beer"},
+        {"id": "b6", "name": "Coca-Cola", "price": 10, "description": "Classic Coke"},
+        {"id": "b7", "name": "Fanta", "price": 10, "description": "Orange flavored soda"},
+        {"id": "b8", "name": "Water", "price": 5, "description": "Bottled mineral water"}
+    ]
+  }
+}
