@@ -446,7 +446,7 @@ nav ul li a:hover::after, nav ul li a.active::after {
 
 .cart-checkout:hover { background-color: #000; }
 
-.cart-toggle-mobile, .cart-toggle-desktop .cart-count {
+.cart-toggle-desktop .cart-count, .cart-toggle-mobile .cart-count {
   position: absolute;
   top: -8px;
   right: -8px;
@@ -463,6 +463,7 @@ nav ul li a:hover::after, nav ul li a.active::after {
 }
 
 .cart-toggle-mobile {
+    display: none; /* Hide on desktop */
     position: fixed;
     bottom: 20px;
     right: 20px;
@@ -476,7 +477,10 @@ nav ul li a:hover::after, nav ul li a.active::after {
     font-size: 1.5rem;
     z-index: 999;
     cursor: pointer;
+    justify-content: center;
+    align-items: center;
 }
+
 .cart-toggle-mobile .cart-count {
     position: absolute;
 }
@@ -724,6 +728,7 @@ footer {
 @media (max-width: 768px) {
   .menu-toggle { display: flex; }
   .cart-toggle-desktop { display: none; }
+  .cart-toggle-mobile { display: flex; }
 
   nav ul {
     position: fixed;
